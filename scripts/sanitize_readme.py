@@ -11,6 +11,8 @@ import sys
 import argparse
 from pathlib import Path
 
+import utils.transport
+import utils.session
 # Sections to remove entirely (marketing/promotional content that impedes clarity)
 REMOVE_SECTIONS = [
     r"## Resources\s*\n.*?(\n## |\n# |\Z)",  # Generic "Resources" with external links
